@@ -25,6 +25,8 @@
 		9FC1613C27170BB100321C41 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FC1613B27170BB100321C41 /* MainViewController.swift */; };
 		9FC1613F27170BB100321C41 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9FC1613D27170BB100321C41 /* Main.storyboard */; };
 		9FC1614127170BB200321C41 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9FC1614027170BB200321C41 /* Assets.xcassets */; };
+		A1B2C3D4271E000100000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4271E000100000001 /* SceneDelegate.swift */; };
+		A1B2C3D4271E000100000004 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4271E000100000005 /* LaunchScreen.storyboard */; };
 		C3F73AE2636138F2AC8D3D67 /* Pods_OVIA.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B3C2A3549883F57AD11552E /* Pods_OVIA.framework */; };
 /* End PBXBuildFile section */
 
@@ -51,6 +53,8 @@
 		9FC1613E27170BB100321C41 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		9FC1614027170BB200321C41 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9FC1614527170BB200321C41 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1B2C3D4271E000100000001 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		A1B2C3D4271E000100000003 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		CFA5C089A9DD905A93190498 /* Pods-OVIA.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OVIA.release.xcconfig"; path = "Target Support Files/Pods-OVIA/Pods-OVIA.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -124,6 +128,7 @@
 			children = (
 				9FC1613D27170BB100321C41 /* Main.storyboard */,
 				9F52BBA72719DC9F00FC80CF /* Login.storyboard */,
+				A1B2C3D4271E000100000005 /* LaunchScreen.storyboard */,
 			);
 			path = Storyboard;
 			sourceTree = "<group>";
@@ -195,6 +200,7 @@
 			isa = PBXGroup;
 			children = (
 				9FC1613727170BB100321C41 /* AppDelegate.swift */,
+				A1B2C3D4271E000100000001 /* SceneDelegate.swift */,
 				9FBFCB352719EC0700EFD99B /* User */,
 				9F52BB9F2719D92200FC80CF /* Controller */,
 				9FBFCB36271A28AD00EFD99B /* Network */,
@@ -270,6 +276,7 @@
 				9F52BBA52719DC9F00FC80CF /* Login.storyboard in Resources */,
 				9FC1614127170BB200321C41 /* Assets.xcassets in Resources */,
 				9FC1613F27170BB100321C41 /* Main.storyboard in Resources */,
+				A1B2C3D4271E000100000004 /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -333,6 +340,7 @@
 				9FC1613C27170BB100321C41 /* MainViewController.swift in Sources */,
 				9F43BF80271B14C90088AEE5 /* WebViewController.swift in Sources */,
 				9FC1613827170BB100321C41 /* AppDelegate.swift in Sources */,
+				A1B2C3D4271E000100000002 /* SceneDelegate.swift in Sources */,
 				9F43BF84271B2C2E0088AEE5 /* Settings.swift in Sources */,
 				9F43BF82271B2BAA0088AEE5 /* NetworkCalls.swift in Sources */,
 				9FBFCB3A271A312100EFD99B /* Alerts.swift in Sources */,
@@ -357,6 +365,14 @@
 				9FC1613E27170BB100321C41 /* Base */,
 			);
 			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4271E000100000005 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A1B2C3D4271E000100000003 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
 			sourceTree = "<group>";
 		};
 /* End PBXVariantGroup section */
@@ -491,7 +507,6 @@
 				INFOPLIST_FILE = OVIA/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -520,7 +535,6 @@
 				INFOPLIST_FILE = OVIA/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (

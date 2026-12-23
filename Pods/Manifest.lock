@@ -1,16 +1,16 @@
 PODS:
-  - Alamofire (5.4.4)
+  - Alamofire (5.12.2)
 
 DEPENDENCIES:
-  - Alamofire (~> 5.4)
+  - Alamofire (= 5.12.2)
 
 SPEC REPOS:
   trunk:
     - Alamofire
 
 SPEC CHECKSUMS:
-  Alamofire: f3b09a368f1582ab751b3fff5460276e0d2cf5c9
+  Alamofire: c5f37d8f438dc1d7fd3ff767f2f80fd01ca381d7
 
-PODFILE CHECKSUM: 677d674b7fbad87e94a724231ca4a289263b85f3
+PODFILE CHECKSUM: 545b33a755461ba97a0232ec22cd4d368e04b9d0
 
-COCOAPODS: 1.11.2
+COCOAPODS: 1.17.0
